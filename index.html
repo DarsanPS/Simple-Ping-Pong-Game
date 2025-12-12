@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Pong</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Ping Pong</h1>
+
+    <div class="scoreboard">
+      <div class="score player-score" id="playerScore">0</div>
+      <div class="score separator">:</div>
+      <div class="score ai-score" id="aiScore">0</div>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+    <div class="controls">
+      <p>Controls: Move your mouse inside the game area or use Arrow Up / Arrow Down to move the left paddle.</p>
+      <p>Click the canvas to pause / resume.</p>
+    </div>
+
+    <footer>
+      Built with HTML, CSS, and JavaScript by DARSAN P S — left paddle: player, right paddle: computer.
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
